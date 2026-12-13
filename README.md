@@ -1,26 +1,24 @@
-Krishna Chaitanya Goud Makthala
+## Krishna Chaitanya Goud Makthala
 
-AI Engineer — Multi-Agent Systems · RAG Pipelines · Production LLMs
+**AI Engineer · Agents · RAG · LLM Evaluation · AWS** — Bristol, UK · [LinkedIn](https://www.linkedin.com/in/krishnachaitanyagoudmakthala)
 
-Bristol, UK  |  Portfolio  |  LinkedIn
+I build production AI systems: multi-agent applications, retrieval pipelines and the evaluation that proves they work. I test every design choice against measured results before adopting it.
 
-I build AI systems that go beyond notebooks — from architecture to production deployment on AWS.
+- **Avsar (contract AI Engineer):** in a team of five, built the agent orchestration, function-calling agents, RAG pipeline and AWS deployment (Docker, ECR, ECS Fargate) of a three-agent platform that went into production.
+- **Accenture (2 years):** built a Python price-audit tool, adopted by the whole team, that cut a daily two-hour check across 164 retail stores to 25–30 minutes.
 
-Most recently delivered a modular multi-agent AI platform at Avsar: three LangChain-orchestrated agents (RAG Guest Concierge, function-calling Booking Assistant, sentiment-based Complaint Triage) behind a FastAPI gateway, containerised with Docker and deployed on Amazon ECS Fargate with GitHub Actions CI/CD.
+### Projects
 
-Projects
-Project	What it does	Stack
-Multi-Agent AI Platform	Three specialised agents for hotel operations on AWS	LangChain · OpenAI · Pinecone · FastAPI · Docker · ECS Fargate
-AskMyDoc	RAG document Q&A — sub-1s responses, Clarification Gate, page-level citations	LangChain · OpenAI · FAISS · Streamlit
-Retail Demand Forecasting	Prophet/ARIMA/XGBoost/LSTM benchmarked on UK ONS data — 2.75% MAPE	Python · Prophet · XGBoost · LSTM · Streamlit
-Tech
+| Project | What it shows | Stack |
+|---|---|---|
+| [AskMyDoc v2](https://github.com/Krishna5301/askmydoc-v2) | RAG over UK legislation, HMRC manuals and 510 contracts; role-based access enforced in the database; every design choice measured on a 98-question test set | Python · PostgreSQL + pgvector · OpenAI embeddings · BM25 · rerankers |
+| [AskMyDoc v1](https://github.com/Krishna5301/AskMyDoc) | Document Q&A that asks a clarifying question when a query is vague, with page-level citations | LangChain · OpenAI · FAISS · Streamlit |
+| [Retail Demand Forecasting](https://github.com/Krishna5301/retail-demand-forecasting) | MSc project: Prophet, ARIMA, XGBoost and LSTM compared on UK ONS data (2.75% MAPE vs ~6.8% baseline) | Python · Prophet · XGBoost · LSTM · Streamlit |
 
-AI / GenAI  ·  LangChain · LangGraph · OpenAI API · Anthropic · Pinecone · FAISS · RAG · Agentic AI · Prompt Engineering · Function Calling · NLP
+### Tech
+**AI / GenAI:** agents and multi-agent systems, LangChain, LangGraph, RAG, function calling, OpenAI API, vector databases (Pinecone, FAISS, pgvector), evaluation
+**ML / Data:** Python, pandas, scikit-learn, XGBoost, Prophet, SQL, time-series forecasting
+**Engineering:** FastAPI, Docker, AWS (ECS Fargate, ECR, S3), GitHub Actions, PostgreSQL
+**Certifications:** AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900)
 
-ML / Data  ·  scikit-learn · XGBoost · LSTM · Prophet · ARIMA · pandas · NumPy · SQL · Time-Series Forecasting
-
-Engineering  ·  Python · FastAPI · Docker · AWS ECS Fargate · ECR · S3 · GitHub Actions · CI/CD
-
-Certifications  ·  AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900)
-
-Open to AI Engineer and Data Scientist roles in the UK — contract or permanent. Right to Work in the UK (Graduate Route Visa, valid until Dec 2027)
+Open to AI Engineer roles in the UK. Full right to work (Graduate visa, valid to Dec 2027).
