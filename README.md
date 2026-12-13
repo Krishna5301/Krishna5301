@@ -16,9 +16,9 @@ I build production AI systems: multi-agent applications, retrieval pipelines and
 | [Retail Demand Forecasting](https://github.com/Krishna5301/retail-demand-forecasting) | MSc project: Prophet, ARIMA, XGBoost and LSTM compared on UK ONS data (2.75% MAPE vs ~6.8% baseline) | Python · Prophet · XGBoost · LSTM · Streamlit |
 
 ### Tech
-**AI / GenAI:** agents and multi-agent systems, LangChain, LangGraph, RAG, function calling, OpenAI API, vector databases (Pinecone, FAISS, pgvector), evaluation
-**ML / Data:** Python, pandas, scikit-learn, XGBoost, Prophet, SQL, time-series forecasting
-**Engineering:** FastAPI, Docker, AWS (ECS Fargate, ECR, S3), GitHub Actions, PostgreSQL
-**Certifications:** AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900)
+- **AI / GenAI:** agents and multi-agent systems, LangChain, LangGraph, RAG, function calling, OpenAI API, vector databases (Pinecone, FAISS, pgvector), evaluation
+- **ML / Data:** Python, pandas, scikit-learn, XGBoost, Prophet, SQL, time-series forecasting
+- **Engineering:** FastAPI, Docker, AWS (ECS Fargate, ECR, S3), GitHub Actions, PostgreSQL
+- **Certifications:** AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals (AZ-900)
 
 Open to AI Engineer roles in the UK. Full right to work (Graduate visa, valid to Dec 2027).
