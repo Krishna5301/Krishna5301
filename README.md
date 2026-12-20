@@ -11,8 +11,8 @@ I build production AI systems: multi-agent applications, retrieval pipelines and
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [AskMyDoc v2](https://github.com/Krishna5301/askmydoc-v2) | RAG over UK legislation, HMRC manuals and 510 contracts; role-based access enforced in the database; every design choice measured on a 98-question test set | Python · PostgreSQL + pgvector · OpenAI embeddings · BM25 · rerankers |
-| [AskMyDoc v1](https://github.com/Krishna5301/AskMyDoc) | Document Q&A that asks a clarifying question when a query is vague, with page-level citations | LangChain · OpenAI · FAISS · Streamlit |
+| [AskMyDoc v2](https://github.com/Krishna5301/askmydoc-v2) | RAG over UK legislation, HMRC manuals and 510 contracts; role-based access enforced in the database; every design choice measured on a 98-question evaluation set | Python · PostgreSQL + pgvector · OpenAI embeddings · BM25 · rerankers |
+| [AskMyDoc v1](https://github.com/Krishna5301/AskMyDoc) · [**Try it live**](https://askmydoc-krishna.streamlit.app/) | Document Q&A that answers only from the document with page citations, asks back when a question is vague, and says when the answer isn't there; 93% on a frozen 74-question test set including multi-turn follow-ups ([evaluation](https://github.com/Krishna5301/AskMyDoc/tree/main/eval)) | LangChain · OpenAI · FAISS · Streamlit |
 | [Retail Demand Forecasting](https://github.com/Krishna5301/retail-demand-forecasting) | MSc project: Prophet, ARIMA, XGBoost and LSTM compared on UK ONS data (2.75% MAPE vs ~6.8% baseline) | Python · Prophet · XGBoost · LSTM · Streamlit |
 
 ### Tech
